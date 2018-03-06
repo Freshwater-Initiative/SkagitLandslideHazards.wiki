@@ -15,6 +15,6 @@ Develop Issues and next steps for linking DHSVM to Landlab landslide component.
 Upload signed Data Use Agreement as a new HydroShare project. Add description to a new Wiki page. 
 Document project management approach on new Wiki page. 
 Decide that next priority is to schedule and prepare for a CIG project introduction presentation.
-Agenda for next week: Draft presentation. Review saturation time series. 
+Agenda for next week: Draft presentation. Upcoming data tasks: develop saturation time series python code
 
 3-13-18 
