@@ -12,4 +12,6 @@ When this data is made public outside of the FOIA process (on HydroShare, Github
 
 Further, the data use agreement ensures that if a new data user builds on the product, that the result of their work is also made public.  
 
-We are implementing this process using a software feature on the HydroShare collaborative web platform.  When published data is downloaded, the user must check a box confirming that they agree to this data use agreement.  <link>
+We are implementing this process using a software feature on the HydroShare collaborative web platform.  When published data is downloaded, the user must check a box confirming that they agree to this data use agreement.  
+
+[Link to pdf of Skagit DHSVM Glacio-hydrology Model Data Use Agreement](https://www.hydroshare.org/django_irods/download/a3d213ce180a4fbeb7c354565c35fb87/data/contents/MOA_DHSVM%20Data%20Sharing%20Agreement_2018.pdf)
