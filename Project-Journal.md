@@ -13,4 +13,8 @@ Develop Issues and next steps for linking DHSVM to Landlab landslide component.
 
 3-6-18 
 Upload signed Data Use Agreement as a new HydroShare project. Add description to a new Wiki page. 
-Plan upcoming CIG presentation. 
+Document project management approach on new Wiki page. 
+Decide that next priority is to schedule and prepare for a CIG project introduction presentation.
+Agenda for next week: Draft presentation. Review saturation time series. 
+
+3-13-18 
