@@ -17,4 +17,6 @@ Document project management approach on new Wiki page.
 Decide that next priority is to schedule and prepare for a CIG project introduction presentation.
 Agenda for next week: Draft presentation. Upcoming data tasks: develop saturation time series python code
 
-3-13-18 
+4-16-18
+Developed PowerPoint presentation for CIG brownbag presentation - given this date
+ 
