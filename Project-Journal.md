@@ -2,6 +2,15 @@ SCL LANDSLIDE PROJECT JOURNAL
 
 Purpose: to track progress and planning for project activities
 NOTE: moved most recent to top for east of follow-up
+4-19-18
+Added Issue for code publication with checklist of plan
+PPT of project overview added to Github.  Christina will share with CEE collaborators (Jeff, Jessica, Erkan) to see how Jeff's paper contributes (or not). 
+What is a metadata management plan?  Who is funding? Contributing? Collaborating? So that research products are accurately annotated. 
+Deliverable management plan: list of research products = data, code, papers, maps, reports, Storymap (list similar to NSF prior results section "demonstration that products are available", FAIR statement
+     Data management plan: list of datasets - archive of inventory that has HydroSHare DOIs/hyperlink
+     Code management plan:  Github -> collaborating Githubs e.g. PNNL -> JOSS publication(s)
+        Provenance/metadata management plan: funder, author, owner, contributor, institution, communication
+     
 
 4-16-18
 Developed PowerPoint presentation for CIG brownbag presentation - given this date
