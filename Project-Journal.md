@@ -16,7 +16,7 @@ Deliverable management plan: list of research products = data, code, papers, map
  
    Code management plan:  Github -> collaborating Githubs e.g. PNNL -> JOSS publication(s)
  
-       Provenance/metadata management plan: funder, author, owner, contributor, institution, communication
+   Provenance/metadata management plan: funder, author, owner, contributor, institution, communication
      
 
 4-16-18
