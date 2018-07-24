@@ -3,6 +3,10 @@ SCL LANDSLIDE PROJECT JOURNAL
 Purpose: to track progress and planning for project activities
 NOTE: moved most recent to top for east of follow-up
 
+Update with Nicoleta joining the team
+
+Update with Brown bag and issues added since April 
+
 4-19-18
 
 Added Issue for code publication with checklist of plan
