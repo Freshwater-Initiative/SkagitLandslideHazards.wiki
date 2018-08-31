@@ -1,7 +1,6 @@
 SCL LANDSLIDE PROJECT JOURNAL
 
-_Purpose: to track progress and planning for project activities_
-NOTE: moved most recent to top for east of follow-up
+_Purpose: to track progress and planning for project activities. NOTE: moved most recent to top for east of follow-up_
 
 8-30-2018
 Nicoleta presented draft code and results for saturation extent - Jupyter Notebook is on this repo (see Code). 
