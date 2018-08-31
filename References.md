@@ -1,6 +1,7 @@
 _We stand on the shoulders of giants (or giant landslides, or so it would seem)._
 
 **USGS and related work**
+
 McGuire LA , FK Rengers, JW Kean, DM Staley, BB Mirus, Incorporating spatially heterogeneous infiltration capacity into hydrologic models with applications for simulating post‐wildfire debris flow initiation; Hydrological Processes 32 (9), 1173-1187; 2018
 
 Mirus BB, RE Becker, RL Baum, JB Smith; Integrating real-time subsurface hydrologic monitoring with empirical rainfall thresholds to improve landslide early warning; Landslides, 1-11, 2018
@@ -8,6 +9,7 @@ Mirus BB, RE Becker, RL Baum, JB Smith; Integrating real-time subsurface hydrolo
 Thomas MA , BB Mirus, BD Collins, N Lu, JW Godt  Variability in soil-water retention properties and implications for physics-based simulation of landslide early warning criteria, Landslides, 1-13
 
 **ETH Zurich and related work**
+
 Lehmann, P., J. von Ruette, and D. Or (2018), [How landslides become disasters](https://eos.org/project-updates/how-landslides-become-disasters?utm_source=eos&utm_medium=email&utm_campaign=EosBuzz083118) , Eos, 99, https://doi.org/10.1029/2018EO104549. Published on 27 August 2018.
 
 Fan, L., et al. (2017), Linking rainfall-induced landslides with debris flows runout patterns towards catchment scale hazard assessment, Geomorphology, 280, 1–15, https://doi.org/10.1016/j.geomorph.2016.10.007.
