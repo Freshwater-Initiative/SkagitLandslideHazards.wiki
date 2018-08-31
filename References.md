@@ -15,3 +15,5 @@ Landslides, 1-11
 Variability in soil-water retention properties and implications for physics-based simulation of landslide early warning criteria
 MA Thomas, BB Mirus, BD Collins, N Lu, JW Godt
 Landslides, 1-13
+
+[How Landslides Become Disasters](https://eos.org/project-updates/how-landslides-become-disasters?utm_source=eos&utm_medium=email&utm_campaign=EosBuzz083118)
