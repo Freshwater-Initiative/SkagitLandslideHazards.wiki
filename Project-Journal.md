@@ -1,11 +1,26 @@
 SCL LANDSLIDE PROJECT JOURNAL
 
-Purpose: to track progress and planning for project activities
+_Purpose: to track progress and planning for project activities_
 NOTE: moved most recent to top for east of follow-up
 
-Update with Nicoleta joining the team
+8-30-2018
+Nicoleta presented draft code and results for saturation extent - Jupyter Notebook is on this repo (see Code). 
 
-Update with Brown bag and issues added since April 
+8-2018
+Christina worked on Skagit and Sauk model instance updates.  The temperature model must be 'On' for the saturation extent file to be printed. This result includes printing a very large Outflow.Only file which gives streamflow at every timestep for each link in the network (1300 for Skagit; 400 for Sauk).  The plan is to use the Sauk saturation extent output file to extract the date of the annual maximum peak saturation extent, and use this to print DHSVM model outputs.  Pseudo code and plan discussed with Nicoleta.  The limitation is that the Sauk report and model runs include only 1960-2010 and 2030-2099 time series.  Our goal is to have an annual time series from with to develop a distribution. TBD - do we need to rerun the Sauk model? Or the Skagit model? for 1915-2099.  
+
+Christina worked on setting up purchase order and virtual machine instance the correct size for the Skagit model runs on Amazon Web Service.  The cost per run for the Skagit is estimated at $1000 (actual cost TBD).  
+
+Hyak has been overhauled with a new operating system and batch job submission code needs to be rewritten.  Christina investigated with the Computational Hydrology lab (Bart) and has a 8/31 meeting set up with Oriana to learn the new code needed to run the Skagit model on Hyak - but currently there is not sufficient storage space to run the model for 1915-2099 (for all future runs - how many do we really need?)
+
+7-2018
+Rebudgeted project to include Nicoleta Cristea and Crystal Raymond.
+
+6-2018
+Hired Nicoleta Cristea as Freshwater-eScience research scientist 
+
+5-2018
+Developed project slide show and Ronda presented to the Climate Impacts Group. 
 
 4-19-18
 
