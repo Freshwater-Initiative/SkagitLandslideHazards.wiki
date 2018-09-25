@@ -2,6 +2,11 @@ SCL LANDSLIDE PROJECT JOURNAL
 
 _Purpose: to track progress and planning for project activities. NOTE: moved most recent to top for east of follow-up_
 
+9-24-2018
+Nicoleta and Christina met to review code for selecting storms.  Reviewing sediment peaks, temperature model availability, updated Github with all available saturation_extent.txt files.  Later work for paper discussion and figures will look at peak events from streamflow and precipitation. 
+
+It would take 2 Terrabytes of space to run the Sauk temperature model for 1915-2099 for 20 models (10 GCM; 2 Scenarios). Can we change DHSVM temperature model to print saturation_extent but not other big outflow.only?  To get a continuous saturation_extent time series, we need to rerun the temperature model for missing parts on Pogolinux. 
+
 8-30-2018
 Nicoleta presented draft code and results for saturation extent - Jupyter Notebook is on this repo (see Code). 
 
