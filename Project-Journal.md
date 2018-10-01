@@ -2,10 +2,15 @@ SCL LANDSLIDE PROJECT JOURNAL
 
 _Purpose: to track progress and planning for project activities. NOTE: moved most recent to top for east of follow-up_
 
+10/1/2018 
+Nicoleta and Christina met to review 9-24 decisions and plans for next steps - deliver list of peak annual saturation events in DHSVM formatted dates for all provided time periods, scenarios, and models (N) to start Skagit model runs on AWS (C). 
+
 9-24-2018
 Nicoleta and Christina met to review code for selecting storms.  Reviewing sediment peaks, temperature model availability, updated Github with all available saturation_extent.txt files.  Later work for paper discussion and figures will look at peak events from streamflow and precipitation. 
 
 It would take 2 Terrabytes of space to run the Sauk temperature model for 1915-2099 for 20 models (10 GCM; 2 Scenarios). Can we change DHSVM temperature model to print saturation_extent but not other big outflow.only?  To get a continuous saturation_extent time series, we need to rerun the temperature model for missing parts on Pogolinux. 
+
+Christina and Ronda met to review the contract. Files from the DHSVM-RBM Sauk model results for historic and future were committed to this repo under the folder 'saturation_extent_files'.    'What is a Storm?'  Issue was updated. 
 
 8-30-2018
 Nicoleta presented draft code and results for saturation extent - Jupyter Notebook is on this repo (see Code). 
