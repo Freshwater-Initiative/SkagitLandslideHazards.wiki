@@ -8,7 +8,8 @@ We can measure this by counting peak saturation events that occur in the fall (O
 
 **Is landslide probability likely to increase due to changes in recharge considering changes in extreme soil saturation?  What is the uncertainty of future changes?**
 
-Using Landlab landslide probability component populated with the statistical distribution from historic and future recharge, we can model the probability of failure change between historic and an ensemble of future scenarios. Uncertainty range is provided by a range of three GCMs and two scenarios. 
+Using Landlab landslide probability component populated with the statistical distribution from historic and future recharge, we can model the probability of failure change between historic and an ensemble of future scenarios. Uncertainty range is provided by a range of three GCMs and two scenarios by aggregating spatial distribution by sub-watershed, elevation, and vegetation. 
 
-**How can we characterize landslide probability in the case of fire induce land cover changes and resulting changes root cohesion?**
+**How can we characterize landslide probability in the case of fire induced land cover changes given the resulting changes root cohesion?**
 
+Run the model focused on the Goodell watershed near the dam, power line, road and infrastructure with spatial distribution of observed fire. 
