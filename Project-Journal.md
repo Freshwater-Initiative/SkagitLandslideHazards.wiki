@@ -1,6 +1,14 @@
 SCL LANDSLIDE PROJECT JOURNAL
 
 _Purpose: to track progress and planning for project activities. NOTE: moved most recent to top for east of follow-up_
+10/1/2018 
+Nicoleta and Christina and Ronda met at eScience. 
+Reviewed code to print dates for DHSVM model runs. 
+Discussed model runs on Mox.Hyak and transfer formats. 
+Outlined paper: 
+
+Is landslide probability more sensitive to climate change (recharge) or fire (cohesion) ? 
+Use Goodell Fire footprint 2015 August.  
 
 10/1/2018 
 Nicoleta and Christina met to review 9-24 decisions and plans for next steps - deliver list of peak annual saturation events in DHSVM formatted dates for all provided time periods, scenarios, and models (N) to start Skagit model runs on AWS (C). 
