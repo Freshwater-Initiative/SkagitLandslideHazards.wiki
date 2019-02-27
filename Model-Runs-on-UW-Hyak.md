@@ -7,4 +7,16 @@ Questions? E-mail help@uw.edu with "hyak" in the subject.
 Helpful resources: 
 Run "scontrol show res" to see any reservations in place that will prevent your jobs from running with a "(ReqNodeNotAvail,*" error.
 
-[Submit job example for DHSVM](link here)
+Useful code bits:
+
+Edit file for submitting job
+>nano submitDHSVM.slurm
+
+Submit job
+>sbatch submitDHSVM.slurm
+
+Check jobs in group
+>squeue -q coastal
+
+Check jobs for user (e.g. cband)
+>squeue -u cband
