@@ -40,19 +40,30 @@ Cancel jobs (e.g job ID)
 
 >#SBATCH --mail-type=FAIL
 
-
 >#SBATCH --account=coastal
+
 >#SBATCH --partition=coastal
+
 >## Resources
+
 >## Nodes
+
 >#SBATCH --nodes=1
+
 >## Tasks per node (Slurm assumes you want to run 28 tasks per node unless explicitly $
+
 >#SBATCH --ntasks-per-node=26
+
 >## Walltime (hh:mm:ss)
+
 >#SBATCH --time=300:00:00
+
 >## Memory per node
+
 >#SBATCH --mem=100G
+
 >## Specify the working directory for this job
+
 >#SBATCH --workdir=/gscratch/coastal/cband/skagit/Skagit/
 
 >## Modules needed to run
