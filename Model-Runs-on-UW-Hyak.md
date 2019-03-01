@@ -25,7 +25,7 @@ Cancel jobs (e.g job ID)
 > scancel 651908  
 
 Sample slurm single model run job submit file
->#!/bin/bash
+`>#!/bin/bash
 >## job name
 >#SBATCH --job-name=DHSVMskagit_run20190227
 
@@ -50,6 +50,7 @@ Sample slurm single model run job submit file
 >#SBATCH --workdir=/gscratch/coastal/cband/skagit/Skagit/
 
 >## Modules needed to run
->/gscratch/coastal/cband/skagit/Skagit/DHSVM3.1.3 /gscratch/coastal/cband/skagit/Skagi$
+>/gscratch/coastal/cband/skagit/Skagit/DHSVM3.1.3 /gscratch/coastal/cband/skagit/Skagit/INPUT.skagitSCLlandslide.historic1960.bclivlow.G > log_INPUT_SCLhist
+ '
 
 
