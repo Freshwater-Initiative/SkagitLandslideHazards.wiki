@@ -25,8 +25,11 @@ Cancel jobs (e.g job ID)
 > scancel 651908  
 
 Sample slurm single model run job submit file
+
 `>#!/bin/bash'
+
 '>## job name'
+
 '>#SBATCH --job-name=DHSVMskagit_run20190227'
 
 '>#SBATCH --mail-user=cband@uw.edu   # email address'
