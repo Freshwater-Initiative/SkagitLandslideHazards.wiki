@@ -24,17 +24,20 @@ Check jobs for user (e.g. cband)
 Cancel jobs (e.g job ID)
 > scancel 651908  
 
-Sample slurm single model run job submit file
+### Sample slurm single model run job submit file
 
-`>#!/bin/bash'
+>#!/bin/bash
 
-'>## job name'
+>## job name
 
-'>#SBATCH --job-name=DHSVMskagit_run20190227'
+>#SBATCH --job-name=DHSVMskagit_run20190227
 
-'>#SBATCH --mail-user=cband@uw.edu   # email address'
+>#SBATCH --mail-user=cband@uw.edu   # email address
+
 >#SBATCH --mail-type=BEGIN
+
 >#SBATCH --mail-type=END
+
 >#SBATCH --mail-type=FAIL
 
 
