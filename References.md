@@ -19,3 +19,8 @@ Lehmann, P., and D. Or (2012), Hydromechanical triggering of landslides: From pr
 Rickenmann, D. (1999), Empirical relationships for debris flows, Nat. Hazards, 19, 47–77, https://doi.org/10.1023/A:1008064220727.
 
 von Ruette, J., P. Lehmann, and D. Or (2013), Rainfall‐triggered shallow landslides at catchment scale: Threshold mechanics‐based modeling for abruptness and localization, Water Resour. Res., 49, 6,266–6,285, https://doi.org/10.1002/wrcr.20418.
+
+FIRES
+
+Joel B. Sankey  Jason Kreitler  Todd J. Hawbaker  Jason L. McVay  Mary Ellen Miller  Erich R. Mueller Nicole M. Vaillant  Scott E. Lowe  Temuulen T. Sankey 2017   Geophysical Research Letters Volume 44, Issue 17     Research Letter  Full Access
+Climate, wildfire, and erosion ensemble foretells more sediment in western USA watersheds   https://doi.org/10.1002/2017GL073979
