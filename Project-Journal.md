@@ -13,7 +13,7 @@ Intentions for 4/5/2019 sprint
 3. finalize hydroshare DHSVM appendix from Skagit Report
 
 Housekeeping:
-1. Add new Github issues.  
+1. Add new Github issues (realignment process, collaboration culture review,...)
 2. Add due dates and milestones to the issues. 
 3. Set next sprints in calendar. 
 
