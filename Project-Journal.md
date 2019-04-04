@@ -3,7 +3,7 @@ SCL LANDSLIDE PROJECT JOURNAL
 _Purpose: to track progress and planning for project activities. NOTE: moved most recent to top for east of follow-up_
 
 4/4/2019
-
+![Landslide Sprint #1](https://github.com/Freshwater-Initiative/SkagitLandslideHazards/blob/master/LandslideProjectWork_20190404.JPG)
 
 10/1/2018 
 Nicoleta and Christina and Ronda met at eScience. 
