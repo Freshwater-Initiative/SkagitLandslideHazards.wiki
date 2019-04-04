@@ -3,6 +3,21 @@ SCL LANDSLIDE PROJECT JOURNAL
 _Purpose: to track progress and planning for project activities. NOTE: moved most recent to top for east of follow-up_
 
 4/4/2019
+
+Notice that the check marks are faint but definitive. DONE!  
+Ronda and Christina cleaned up this Github repo, closed or assigned remaining issues and dropped cards into Project. 
+
+Intentions for 4/5/2019 sprint
+1. look at DHSVM results
+2. upload GIS files to hydroshare
+3. finalize hydroshare DHSVM appendix from Skagit Report
+
+Housekeeping:
+1. Add new Github issues.  
+2. Add due dates and milestones to the issues. 
+3. Set next sprints in calendar. 
+
+
 ![Landslide Sprint #1](https://github.com/Freshwater-Initiative/SkagitLandslideHazards/blob/master/LandslideProjectWork_20190404.JPG)
 
 10/1/2018 
