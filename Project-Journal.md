@@ -1,6 +1,10 @@
 SCL LANDSLIDE PROJECT JOURNAL
 
 _Purpose: to track progress and planning for project activities. NOTE: moved most recent to top for east of follow-up_
+
+4/4/2019
+
+
 10/1/2018 
 Nicoleta and Christina and Ronda met at eScience. 
 Reviewed code to print dates for DHSVM model runs. 
