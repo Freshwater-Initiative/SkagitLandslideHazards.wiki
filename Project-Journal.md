@@ -2,20 +2,34 @@ SCL LANDSLIDE PROJECT JOURNAL
 
 _Purpose: to track progress and planning for project activities. NOTE: moved most recent to top for east of follow-up_
 
+Intentions for 4/16/2019
+0. Run model for last 10 years
+1. Finish GIS inputs - on Hydroshare and ready to use in a Notebook
+Be ready to edit Landslide component
+2. Figure out code workflow needs for May work - big.asc on Hydroshare with python code to generate animations; clip skagit row/col to landlab row/col
+3. finalize hydroshare DHSVM appendix from Skagit Report  
+
+Housekeeping:
+1. Update and Add new Github issues (realignment process, collaboration culture review,...)
+2. Add due dates and milestones to the issues. 
+3. Set next sprints in calendar. 
+4. Amend contract
+
+4/5/2019 
+1. look at DHSVM results  DONE
+2. upload GIS files to hydroshare  DONE 
+++
+Mapped depth to water table, soil, and ice for sample outputs. 
+Investigated inconsistencies in Okanogan soil data
+Cleaned up merged soil polygon file for mapping DHSVM parameter inputs.
+Reviewed soil depth and soil parameter processes from previous work - started new Github issue.
+Finished study area outline and boundary - on Hydroshare.
+Discussed strategy to subset landslide model as a clip within Skagit DHSVM
+
 4/4/2019
 
 Notice that the check marks are faint but definitive. DONE!  
 Ronda and Christina cleaned up this Github repo, closed or assigned remaining issues and dropped cards into Project. 
-
-Intentions for 4/5/2019 sprint
-1. look at DHSVM results
-2. upload GIS files to hydroshare
-3. finalize hydroshare DHSVM appendix from Skagit Report
-
-Housekeeping:
-1. Add new Github issues (realignment process, collaboration culture review,...)
-2. Add due dates and milestones to the issues. 
-3. Set next sprints in calendar. 
 
 
 ![Landslide Sprint #1](https://github.com/Freshwater-Initiative/SkagitLandslideHazards/blob/master/LandslideProjectWork_20190404.JPG)
