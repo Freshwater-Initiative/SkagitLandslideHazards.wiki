@@ -1,8 +1,8 @@
-SCL LANDSLIDE PROJECT JOURNAL
+# SCL LANDSLIDE PROJECT JOURNAL
 
 _Purpose: to track progress and planning for project activities. NOTE: moved most recent to top for east of follow-up_
 
-Intentions for 4/16/2019
+**Intentions for 4/16/2019**
 0. Run model for last 10 years
 1. Finish GIS inputs - on Hydroshare and ready to use in a Notebook
 Be ready to edit Landslide component
@@ -15,7 +15,7 @@ Housekeeping:
 3. Set next sprints in calendar. 
 4. Amend contract
 
-4/5/2019 
+**4/5/2019** 
 1. look at DHSVM results  DONE
 2. upload GIS files to hydroshare  DONE 
 ++
@@ -26,7 +26,7 @@ Reviewed soil depth and soil parameter processes from previous work - started ne
 Finished study area outline and boundary - on Hydroshare.
 Discussed strategy to subset landslide model as a clip within Skagit DHSVM
 
-4/4/2019
+**4/4/2019**
 
 Notice that the check marks are faint but definitive. DONE!  
 Ronda and Christina cleaned up this Github repo, closed or assigned remaining issues and dropped cards into Project. 
@@ -34,7 +34,7 @@ Ronda and Christina cleaned up this Github repo, closed or assigned remaining is
 
 ![Landslide Sprint #1](https://github.com/Freshwater-Initiative/SkagitLandslideHazards/blob/master/LandslideProjectWork_20190404.JPG)
 
-10/1/2018 
+**10/1/2018** 
 Nicoleta and Christina and Ronda met at eScience. 
 Reviewed code to print dates for DHSVM model runs. 
 Discussed model runs on Mox.Hyak and transfer formats. 
