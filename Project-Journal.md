@@ -18,13 +18,21 @@ Housekeeping:
 **4/5/2019** 
 1. look at DHSVM results  DONE
 2. upload GIS files to hydroshare  DONE 
+
 ++
+
 Mapped depth to water table, soil, and ice for sample outputs. 
+
 Investigated inconsistencies in Okanogan soil data
+
 Cleaned up merged soil polygon file for mapping DHSVM parameter inputs.
+
 Reviewed soil depth and soil parameter processes from previous work - started new Github issue.
+
 Finished study area outline and boundary - on Hydroshare.
+
 Discussed strategy to subset landslide model as a clip within Skagit DHSVM
+
 
 **4/4/2019**
 
