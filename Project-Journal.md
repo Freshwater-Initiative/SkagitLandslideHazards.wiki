@@ -2,6 +2,13 @@
 
 _Purpose: to track progress and planning for project activities. NOTE: moved most recent to top for east of follow-up_
 
+**Work accomplished 4/16/2019**
+0. Reviewed forcing data paper for methodology input 
+1. Review streamflow tools based on DHSVM modeling
+2. Identified GIS files remaining to be uploaded to hydroshare
+3. Justified GCM 3 model selection
+4. Load landslide.py code to hydroshare needed to edit for groundwater depth
+
 **Intentions for 4/16/2019**
 0. Run model for last 10 years
 1. Finish GIS inputs - on Hydroshare and ready to use in a Notebook
