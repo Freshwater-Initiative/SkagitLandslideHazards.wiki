@@ -3,17 +3,17 @@
 _Purpose: to track progress and planning for project activities. NOTE: moved most recent to top for east of follow-up_
 
 **
-Update 'what is a storm?' code and finalize. (Nicoleta). Testing by Ronda and Christina
+1. Update 'what is a storm?' code and finalize. (Nicoleta). Testing by Ronda and Christina
 
-Write up methods. Add figure to paper with description (Nicoleta). 
+2. Write up methods. Add figure to paper with description (Nicoleta). 
 
-Design workflow for DHSVM - Landlab coupling: ASCII to probability distribution for 150 m and 30 m grid cells (Christina and Nicoleta). Christina will get code samples from Jim's work. 
+3. Design workflow for DHSVM - Landlab coupling: ASCII to probability distribution for 150 m and 30 m grid cells (Christina and Nicoleta). Christina will get code samples from Jim's work. 
 
-Finalize GIS inputs for Landlab component (Ronda). Write up sections and data management for digital appendix. 
+4. Finalize GIS inputs for Landlab component (Ronda). Write up sections and data management for digital appendix.  Move paper to Google doc or Word with versions on Hydroshare. 
 
-Setup test notebook linked to new component updated for depth to water table instead of recharge. Test with recharge first.
+5. Setup test notebook linked to new component updated for depth to water table instead of recharge. Test with recharge first.
 
-Review figures and plan for next meeting. 
+6. Review figures and plan for next meeting. 
 
 
 **Work accomplished 4/16/2019**
