@@ -2,7 +2,15 @@
 
 _Purpose: to track progress and planning for project activities. NOTE: moved most recent to top for east of follow-up_
 
-**
+** Work Agenda 5/X/2019 **
+
+1. Setup test notebook linked to new component updated for depth to water table instead of recharge. Test with recharge first.
+
+2. Writing tasks from below. 
+
+3. Review figures.
+
+** Work Agenda 5/2/2019 **
 1. Update 'what is a storm?' code and finalize. (Nicoleta). Testing by Ronda and Christina
 
 2. Write up methods. Add figure to paper with description (Nicoleta). 
@@ -15,6 +23,19 @@ _Purpose: to track progress and planning for project activities. NOTE: moved mos
 
 6. Review figures and plan for next meeting. 
 
+Work DONE: 
+
+Set up Zotero
+
+Set up Google Team Drive Doc and reviewed Paper outline, figures, and research questions. 
+
+Set up Github fork connections to Master. 
+
+Christina delivered saturation extent dates to Nicoleta on Github, and [depth to water table DHSVM outputs on HydroShare](https://www.hydroshare.org/resource/70d746c7da584ae6bd2f88deb5a4c188/).  Download [dtw_DHSVMoutput_20190502.tar](https://www.hydroshare.org/resource/70d746c7da584ae6bd2f88deb5a4c188/data/contents/dtw_DHSVMoutput_20190502.tar)
+
+Worked on items 1-4 above. To do for next meeting is #5
+
+Updated issues: GIS input parameters, What is a Storm, DHSVM Groundwater, 
 
 **Work accomplished 4/16/2019**
 
