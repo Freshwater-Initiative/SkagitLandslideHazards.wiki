@@ -2,7 +2,7 @@
 
 _Purpose: to track progress and planning for project activities. NOTE: moved most recent to top for east of follow-up_
 
-** Work Agenda 5/X/2019 **
+**Work Agenda 5/X/2019**
 
 1. Setup test notebook linked to new component updated for depth to water table instead of recharge. Test with recharge first.
 
@@ -10,7 +10,7 @@ _Purpose: to track progress and planning for project activities. NOTE: moved mos
 
 3. Review figures.
 
-** Work Agenda 5/2/2019 **
+**Work Agenda 5/2/2019**
 1. Update 'what is a storm?' code and finalize. (Nicoleta). Testing by Ronda and Christina
 
 2. Write up methods. Add figure to paper with description (Nicoleta). 
@@ -23,7 +23,7 @@ _Purpose: to track progress and planning for project activities. NOTE: moved mos
 
 6. Review figures and plan for next meeting. 
 
-Work DONE: 
+**Work DONE 5/2/2019:**
 
 Set up Zotero
 
