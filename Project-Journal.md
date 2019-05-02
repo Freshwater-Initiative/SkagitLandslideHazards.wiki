@@ -2,7 +2,7 @@
 
 _Purpose: to track progress and planning for project activities. NOTE: moved most recent to top for east of follow-up_
 
-**Work Agenda 5/X/2019**
+**Work Agenda 5/7/2019**
 
 1. Setup test notebook linked to new component updated for depth to water table instead of recharge. Test with recharge first.
 
