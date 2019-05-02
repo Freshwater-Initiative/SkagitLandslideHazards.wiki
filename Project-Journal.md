@@ -4,7 +4,7 @@ _Purpose: to track progress and planning for project activities. NOTE: moved mos
 
 **Work Agenda 5/7/2019**
 
-1. Setup test notebook linked to new component updated for depth to water table instead of recharge. Test with recharge first.
+1. Setup test notebook with hypothetical model and linked to new component updated for depth to water table instead of recharge. 
 
 2. Writing tasks from below. 
 
