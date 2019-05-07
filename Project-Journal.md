@@ -2,6 +2,32 @@
 
 _Purpose: to track progress and planning for project activities. NOTE: moved most recent to top for east of follow-up_
 
+**Next meeting**
+
+* Writing tasks from below (All)
+* Recloase LULC from cohesion in paper x 100 - set ice/snow/water to 1, wetland to 2 (Ronda)
+* review landslide code (Ronda)
+* test and push new component to Landlab (Christina)
+* test workflow with sauk dhsvm outputs - get distribution of dtw (Nicoleta)
+
+**5/7/2019**
+
+Ronda completed 
+
+1) LNIC for N. Cascades
+2) Recoded to 8 LULC
+3) Converted reclass & cohesion and put on Hydroshare
+
+Christina completed
+1) Restart 100 year model
+2) Make new HS resource
+3) Test hypothetical model with depth 
+4) Copy original data resource and finish metadata
+
+Nicoleta completed
+1) code update for correct saturation date printing
+
+
 **Work Agenda 5/7/2019**
 
 1. Setup test notebook with hypothetical model and linked to new component updated for depth to water table instead of recharge. 
