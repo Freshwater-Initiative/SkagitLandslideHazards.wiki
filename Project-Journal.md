@@ -1,14 +1,25 @@
 # SCL LANDSLIDE PROJECT JOURNAL
+## Project Motivation: Produce a credible scientific hazard map for Skagit stakeholders.
+### Publication of the improved scientific processes, data, and models in peer reviewed open source online publications will demonstrate at a regional scale the influence of fire on landslide probability given climate change predictions. 
 
 _Purpose: to track progress and planning for project activities. NOTE: moved most recent to top for east of follow-up_
 
 **Next meeting**
 
 * Writing tasks from below (All)
-* Recloase LULC from cohesion in paper x 100 - set ice/snow/water to 1, wetland to 2 (Ronda)
-* review landslide code (Ronda)
 * test and push new component to Landlab (Christina)
 * test workflow with sauk dhsvm outputs - get distribution of dtw (Nicoleta)
+
+**5/16/2019**
+
+1) Study are bounds in Lat/Lon to clip inputs to DHSVM
+2) Go through Landlab component code design
+3) Derive equation updates and write up
+4) Get rasters of % sand, % clay from Skagit soils database - upload existing soil table to Hydroshare
+DONE - * Reclass LULC from cohesion in paper x 100 - set ice/snow/water to 1, wetland to 2 (Ronda)
+DONE review landslide code (Ronda and Christina)
+5) Assign paragraph/table/figure sized writing tasks as Github Issues, that can be moved over as cards. 
+6) Review paper outline
 
 **5/7/2019**
 
