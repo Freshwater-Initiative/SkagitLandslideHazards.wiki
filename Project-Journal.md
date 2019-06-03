@@ -7,8 +7,15 @@ _Purpose: to track progress and planning for project activities. NOTE: moved mos
 **Next meeting**
 
 * Writing tasks from below (All)
-* test and push new component to Landlab (Christina)
+* Test notebooks and new component code (Ronda and Christina),  push new component to Landlab (Christina)
 * test workflow with sauk dhsvm outputs - get distribution of dtw (Nicoleta)
+* copy final model runs from hyak to hydroshare (Christina)
+
+**06/03/2019**
+1) Edited landlab component code, push to github
+2) Updloaded SkagitDHSVM GIS files to Google Drive and HydroShare for Nicoleta
+
+
 
 **5/16/2019**
 
