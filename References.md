@@ -8,7 +8,7 @@ Mirus BB, RE Becker, RL Baum, JB Smith; Integrating real-time subsurface hydrolo
 
 Thomas MA , BB Mirus, BD Collins, N Lu, JW Godt  Variability in soil-water retention properties and implications for physics-based simulation of landslide early warning criteria, Landslides, 1-13
 
-Bessette-Kirton, E. K., Cerovski-Darriau, C., Schulz, W. H., Coe, J. A., Kean, J. W., Godt, J. W., ... & Hughes, K. S. Landslides Triggered by Hurricane Maria: Assessment of an Extreme Event in Puerto Rico.
+Bessette-Kirton, E. K., Cerovski-Darriau, C., Schulz, W. H., Coe, J. A., Kean, J. W., Godt, J. W., ... & Hughes, K. S. Landslides Triggered by Hurricane Maria: Assessment of an Extreme Event in Puerto Rico. GSA Today, v. 29, https://doi.org/10.1130/GSATG383A.1.2019.
 
 ### ETH Zurich and related work
 
