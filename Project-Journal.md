@@ -2,20 +2,20 @@
 ## Project Motivation: Produce a credible scientific hazard map for Skagit stakeholders.
 ### Publication of the improved scientific processes, data, and models in peer reviewed open source online publications will demonstrate at a regional scale the influence of fire on landslide probability given climate change predictions. 
 
-_Purpose: to track progress and planning for project activities. NOTE: moved most recent to top for east of follow-up_
+_Purpose: to track progress and planning for project activities. NOTE: moved most recent to top for ease of follow-up_
 
 **Next meeting**
 
+* plan 3 month calendar
 * Writing tasks from below (All)
 * Test notebooks and new component code (Ronda and Christina),  push new component to Landlab (Christina)
 * test workflow with sauk dhsvm outputs - get distribution of dtw (Nicoleta)
 * copy final model runs from hyak to hydroshare (Christina)
-* plan 3 month calendar
 * UW-Dan Miller contract 
 
 To do list
 1) test hypothetical Landlab component
-2) review Dan's comments. Confirm if our approach is sound.  If so, we can get the soil unit and associated phi into GIS and onto hydroshare as our final input needed.  
+2) review Dan's comments. Confirm if our approach is sound.  Adjust approach if necessary. If ok, we can get the soil unit and associated phi from GIS onto hydroshare as our final input needed.  
 3) script extracting the row/column of all the input data that fits our study area (matching the row/columns we gave Nicoleta) such that we have a matching set up inputs to run the landslide model…maybe put into another hydroshare resource or existing data resource.
 4) write up landlab component equation changes
 5) Get Phi into a GIS layer
@@ -23,6 +23,8 @@ To do list
 **07/24/2019**
 
 Worked on finalizing Landlab component update for recharge.  Equations for high resolution work cancel everything out. 
+Connected the soil's data to the soils feature class in GIS so we could visualize the phi and texture spatially.
+Sent images to Dan for review of phi and soil texture from GIS.
 
 **7/10/2019**
 
