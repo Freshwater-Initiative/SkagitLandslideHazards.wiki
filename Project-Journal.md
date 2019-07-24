@@ -10,21 +10,25 @@ _Purpose: to track progress and planning for project activities. NOTE: moved mos
 * Test notebooks and new component code (Ronda and Christina),  push new component to Landlab (Christina)
 * test workflow with sauk dhsvm outputs - get distribution of dtw (Nicoleta)
 * copy final model runs from hyak to hydroshare (Christina)
+* plan 3 month calendar
+* UW-Dan Miller contract 
+
+To do list
+1) test hypothetical Landlab component
+2) review Dan's comments. Confirm if our approach is sound.  If so, we can get the soil unit and associated phi into GIS and onto hydroshare as our final input needed.  
+3) script extracting the row/column of all the input data that fits our study area (matching the row/columns we gave Nicoleta) such that we have a matching set up inputs to run the landslide model…maybe put into another hydroshare resource or existing data resource.
+4) write up landlab component equation changes
+5) Get Phi into a GIS layer
 
 **07/24/2019**
 
-Agenda
+Worked on finalizing Landlab component update for recharge.  Equations for high resolution work cancel everything out. 
 
-1) review Dan's comments. Confirm if our approach is sound.  If so, we can get the soil unit and associated phi into GIS and onto hydroshare as our final input needed.  
-2) script extracting the row/column of all the input data that fits our study area (matching the row/columns we gave Nicoleta) such that we have a matching set up inputs to run the landslide model…maybe put into another hydroshare resource or existing data resource.
-3) review and write up landlab component equation changes
-4) test hypothetical Landlab component
-
-**missing date**
+**7/10/2019**
 
 Work on phi write up. Talked to Dan Miller. 
 
-**missing date**
+**06/272019**
 
 Work on phi research from Pellewiter 1981 and LISA manual. 
 
