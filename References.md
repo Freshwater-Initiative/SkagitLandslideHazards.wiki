@@ -31,7 +31,7 @@ Climate, wildfire, and erosion ensemble foretells more sediment in western USA w
 
 Gariano, S. L., & Guzzetti, F. (2016). Landslides in a changing climate. Earth-Science Reviews, 162, 227-252.
 
-[HTML] Landslides in a changing climate
+[Landslides in a changing climate](https://www.sciencedirect.com/science/article/pii/S0012825216302458)
 SL Gariano, F Guzzetti - Earth-Science Reviews, 2016 - Elsevier
 Warming of the Earth climate system is unequivocal. That climate changes affect the stability 
 of natural and engineered slopes and have consequences on landslides, is also 
@@ -43,14 +43,14 @@ JA Coe - Slope safety preparedness for impact of climate …, 2017 - books.googl
 responsibilities to improve overall understanding of climate change and its impacts. 
 Improvements will come from pursuing the research needed to understand climate change
 
-Geotechnical Engineering in the Face of Climate Change: Role of Multi-Physics Processes in Partially Saturated Soils
+[Geotechnical Engineering in the Face of Climate Change: Role of Multi-Physics Processes in Partially Saturated Soils](https://ascelibrary.org/doi/abs/10.1061/9780784481585.035)
 F Vahedifard, JM Williams, A AghaKouchak - IFCEE 2018, 2018 - ascelibrary.org
 Climate change is expected to alter the statistics of extreme events including rainfall storms, 
 floods, droughts, and heatwaves. Climate-adaptive geotechnical structures warrant a 
 quantitative assessment of the impacts of emerging and projected extreme patterns on 
  (me - importance of considering climate change in designs)
 
-Physically-based approach for rainfall-induced landslide projections in a changing climate
+[Physically-based approach for rainfall-induced landslide projections in a changing climate](https://www.icevirtuallibrary.com/doi/abs/10.1680/jgeen.18.00216)
 D Salciarini, L Brocca, S Camici… - Proceedings of the …, 2019 - icevirtuallibrary.com
 In a changing climate, assessing the effects that the variation of the expected rainfalls can 
 cause to slope stability is of primary importance. Precipitations are expected to increase, 
