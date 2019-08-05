@@ -56,7 +56,7 @@ In a changing climate, assessing the effects that the variation of the expected 
 cause to slope stability is of primary importance. Precipitations are expected to increase, 
 and, in particular, there will be more events characterized by extreme rainfalls, which
 
-[PDF] An approach to investigate the effects of climate change on landslide hazard at national scale (Romania)
+[An approach to investigate the effects of climate change on landslide hazard at national scale (Romania)](http://www.geo.uaic.ro/sng2017/site_proceedings/Proceedings_SNG2017_ISSN_2559-3021_121.pdf)
 M Jurchescu, D Micu, M Sima, D Bălteanu… - Proceedings of the …, 2017 - geo.uaic.ro
 It is widely recognized that climate change is affecting slope stability. However, there is still a 
 great knowledge gap on landslide-climate interaction, while in data-scarce regions, like 
