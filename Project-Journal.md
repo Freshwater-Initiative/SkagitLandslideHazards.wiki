@@ -20,6 +20,14 @@ To do list
 4) write up landlab component equation changes
 5) Get Phi into a GIS layer
 
+**09/25/2019**
+
+Worked on GIS files making maps.[Google map of Goodell Fire and surrounding HUCS](https://www.google.com/maps/d/u/0/edit?mid=13-UUJ47RPVMrBjPlFvDSALjM9qS_5p8l&ll=48.68644452715087%2C-121.21942511146199&z=15)   Ready for interactive publications!!   Created new HS resource for GIS files for Skagit Basin at [Skagit Basin Geospatial Model Information](https://www.hydroshare.org/resource/eb82ae360b184a749d2a8984b8ca0149/)
+
+Added ice and snow to HydroShare archive - talked to Nicoleta to reverify that depth to water table is on HydroShare at: [Landslide Hazard Modeling in the Skagit Basin](https://www.hydroshare.org/resource/70d746c7da584ae6bd2f88deb5a4c188/) 
+
+Made plans for tracking end of project in Slippery Future Google Drive. 
+
 **07/24/2019**
 
 Worked on finalizing Landlab component update for recharge.  Equations for high resolution work cancel everything out. 
