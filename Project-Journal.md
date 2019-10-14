@@ -4,31 +4,49 @@
 
 _Purpose: to track progress and planning for project activities. NOTE: moved most recent to top for ease of follow-up_
 
-**Next meeting**
+**Priorities by Next meeting**
 
-To do list
+## **10/14/2019 meeting**
+
+C + N - schedule meeting before Oct 14
+* plan 3 month calendar
+* Writing tasks outlined (draft)
+
+### Short List 
+1) Add utility CCORA conference presentation to Figshare.  Add link and version of slides to HydroShare resource with visualization data.  
+2) get DOI for HS data table resource.  Consider data publication (DIB? Christina, Crystal, Ronda, Erkan?).  
+3) Reply to AGU.  Christina will present Lightning Talk. 
+4) upload sketches of AGU figure design
+5) make calendar for figure, writing and poster deadlines
+6) finish invoice updating and follow up with Jill
+
+### Long List
+Book AGU flights
+Confirm all AGU posters and presentations.
 
 Christina
-1) Get fire intensity into Google lyaer, Get Phi into a raster layer for GIS input. 
+1) Get fire intensity into Google layer, Get Phi into a raster layer for GIS input. 
 2) model instance backup on HS
 3) test hypothetical Landlab component
 4) results to Dan
 5) UW-Dan Miller contract 
-6) Test notebooks and new component code (Ronda and Christina),  push new component to Landlab (Christina)
+6) Test notebooks and new component code (Ronda and Christina)
+7) Push new component to Landlab (Christina)
 
 Ronda
 1) Ronda - review Dan's comments. Confirm if our approach is sound.  Adjust approach if necessary. If ok, we can get the soil unit and associated phi from GIS onto hydroshare as our final input needed.   - Ronda
 
 Nicoleta
 1) PR to https://github.com/Freshwater-Initiative/SkagitLandslideHazards.  script extracting the row/column of all the input data that fits our study area (matching the row/columns we gave Nicoleta) such that we have a matching set up inputs to run the landslide model…maybe put into another hydroshare resource or existing data resource.  
-2) test workflow with Skagit dhsvm outputs - get distribution of dtw (Nicoleta) 
-3) Test vizualizing results with XrViz
 
-C + N - schedule meeting before Oct 14
-* plan 3 month calendar
-* Writing tasks outlined (draft)
+2) test workflow with Skagit dhsvm outputs - get distribution of dtw (Nicoleta) - **where is the data?** put on HydroShare in [pyDHSVM folder](https://www.hydroshare.org/resource/70d746c7da584ae6bd2f88deb5a4c188/data/contents/pyDHSVM) in 
+ [Slippery Future Skagit Landslide Hazard Model](https://www.hydroshare.org/resource/70d746c7da584ae6bd2f88deb5a4c188/) 
 
-Oct 14  Agenda
+DONE) Test visualizing results with XrViz - AWESOME!!!
+
+
+
+## Oct 14  Agenda
 * test hypothetical Landlab component (Ronda and Christina)
 * test skagit dtw forcings on Landlab component (Ronda and Christina)
 * Nicoleta priorities
