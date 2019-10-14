@@ -5,12 +5,14 @@
 _Purpose: to track progress and planning for project activities. NOTE: moved most recent to top for ease of follow-up_
 
 **Priorities by Tuesday Oct 22, 2019 Next meetings**
+(Link to Landlab Driver Notebooks)[https://www.hydroshare.org/resource/4cac25933f6448409cab97b293129b4f/]
 
 ## **10/14/2019 meeting**
 
 C + N - schedule meeting before Oct 14
 * plan 3 month calendar
 * Writing tasks outlined (draft)
+* 
 
 ### Short List 
 1) Add utility CCORA conference presentation to Figshare.  Add link and version of slides to HydroShare resource with visualization data.  
