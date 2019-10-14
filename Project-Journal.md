@@ -30,7 +30,7 @@ Christina
 3) test hypothetical Landlab component
 4) results to Dan
 5) UW-Dan Miller contract 
-6) Test notebooks and new component code (Ronda and Christina)
+6) Test notebooks and new component code, edit to read in xray datasets (Ronda and Christina)
 7) Push new component to Landlab (Christina)
 
 Ronda
