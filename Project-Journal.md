@@ -15,7 +15,7 @@ C + N - schedule meeting before Oct 14
 * 
 
 ### Short List 
-1) Add utility CCORA conference presentation to Figshare.  Add link and version of slides to HydroShare resource with visualization data.  
+1) Add utility CCORA conference presentation to Figshare.  Add link and version of slides to HydroShare resource with visualization data.  DONE - but this has nothing to do with this landslide project - put on 'figshare' instead
 2) get DOI for HS data table resource.  Consider data publication (DIB? Christina, Crystal, Ronda, Erkan?).  
 3) Reply to AGU.  Christina will present Lightning Talk. DONE 10/15 (including notifying of presenter change)
 4) upload sketches of AGU figure design - DONE 10/15
